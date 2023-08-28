@@ -1,4 +1,4 @@
-Welcome to the Celestial-Extras wiki!
+<b>Welcome to the Celestial-Extras wiki!</b>
 
 This is a Game Dev Tycoon mod. Proposed to offer features such as
 
@@ -7,4 +7,4 @@ This is a Game Dev Tycoon mod. Proposed to offer features such as
 • Mail
 • Stock market
 
-and more. 
+and more.
