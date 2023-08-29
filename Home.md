@@ -1,6 +1,6 @@
 ## Welcome to the Celestial-Extras wiki!
 
-This is a Game Dev Tycoon mod. Proposed to offer features such as
+This is a Game Dev Tycoon mod wiki. Proposed to offer features such as
 
 <ul>
 <li>Banking system</li>
