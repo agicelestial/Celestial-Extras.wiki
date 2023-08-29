@@ -1,10 +1,13 @@
-<b>Welcome to the Celestial-Extras wiki!</b>
+## Welcome to the Celestial-Extras wiki!
 
 This is a Game Dev Tycoon mod. Proposed to offer features such as
 
-• Banking system
-• Investments
-• Mail
-• Stock market
+<ul>
+<li>Banking system</li>
+<li>Investments</li>
+<li>Mail</li>
+<li>Stock market</li>
+</ul>
 
 and more.
+
