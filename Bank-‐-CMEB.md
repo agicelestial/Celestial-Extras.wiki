@@ -197,4 +197,11 @@
 - Virtual game currency included in the Celestial Extras mod and supported by Celestial Milestone Exclusive Bank\.
 - Its value can rise and fall in real time\.
 
+#### Account Blocking 
+- Conditions that can cause blocking of account are rare\.
+- A user cannot deliberately block an account\.
+- Blocked accounts are unblocked after a specific time\.
+- You loose your blocked balance when you attempt closing a blocked account\.
+- You cannot perform any transaction on a blocked account, but the account can receive transfers, monthly interests, and annual loyalties\.
+
 >Note: All times referred to are specific to Game Dev Tycoon\. When I say 1 year, I do not mean one literal year in real life, but one Game Dev Tycoon year\.
